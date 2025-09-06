@@ -1,0 +1,27 @@
+{
+  "name": "contactmanager-api",
+  "version": "1.0.0",
+  "description": "This is Contact Manager api",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pallavius/API.git"
+  },
+  "author": "Pallavi U S",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pallavius/API/issues"
+  },
+  "homepage": "https://github.com/pallavius/API#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
